@@ -80,7 +80,7 @@ overrides:
   path-to-regexp: ">=0.1.12"
   postcss: ">=8.5.1"
   shell-quote: ">=1.8.2"
-  simple-git: ">=3.27.0"
+  simple-git: ">=3.36.0"
 shamefullyHoist: true
 fetchTimeout: 450000
 dedupeDirectDeps: true
